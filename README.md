@@ -1,3 +1,4 @@
+<img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/9ff5051a-8d71-4bc0-a07e-c8b5b8e1f3af" />
 # FoodLink
 
 **Rescue good food. Feed the community.**
