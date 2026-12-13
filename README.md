@@ -1,4 +1,6 @@
 <img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/241a3759-11ca-4cd0-b230-b06ec59f4fc1" />
+<img width="1322" height="912" alt="image" src="https://github.com/user-attachments/assets/75924fdd-2a0b-4a0d-8744-06eda7be46a2" />
+
 
 # FoodLink
 
